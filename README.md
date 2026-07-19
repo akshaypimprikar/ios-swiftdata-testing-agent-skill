@@ -3,6 +3,9 @@
 <p align="center">
     <img src="https://img.shields.io/badge/iOS-17+-2980b9.svg" alt="Designed for iOS 17 and later." />
     <img src="https://img.shields.io/badge/swift-6.0+-8e44ad.svg" alt="Designed for Swift 6.0 and later." />
+    <a href="https://github.com/twostraws/Swift-Agent-Skills">
+        <img src="https://img.shields.io/badge/Listed_in-Swift--Agent--Skills-27ae60.svg?style=flat" alt="Listed in Swift-Agent-Skills" />
+    </a>
     <a href="https://github.com/akshaypimprikar">
         <img src="https://img.shields.io/badge/Contact-@akshaypimprikar-95a5a6.svg?style=flat" alt="GitHub: @akshaypimprikar" />
     </a>
